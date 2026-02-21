@@ -1,0 +1,6 @@
+CREATE TABLE agenzia (
+     id_utente INT AUTO_INCREMENT PRIMARY KEY,
+     nome VARCHAR(50) NOT NULL,
+     indirizzo INT NOT NULL,
+     telefono INT NOT NULL
+);
